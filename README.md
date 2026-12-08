@@ -57,10 +57,10 @@
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/Fatin-khan/microfluidic-nanoparticle-experiment">microfluidic-nanoparticle-experiment</a></h3>
+<h3><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">microfluidic-nanoparticle-experiment</a></h3>
 <p>A selected public project.</p>
-<p><sub>Jupyter Notebook · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Fatin-khan/microfluidic-nanoparticle-experiment">Read the repository →</a></p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">Read the repository →</a></p>
 </td>
 </tr>
 </table>
@@ -68,7 +68,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Airman">Airman</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Ordinary-Movies-">Ordinary-Movies-</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Ordinary-Movies-">https://github.com/Fatin-khan/staryan-robot-blackbox</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Fatin-khan">Fatin-khan</a></h3><p>Config files for my GitHub profile.</p><p><sub>Open source · ⭐ 0</sub></p></td>
 </tr>
 </table>
