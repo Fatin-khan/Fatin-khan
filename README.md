@@ -27,7 +27,6 @@
 </tr>
 </table>
 
-<p><sub>I'm Fatin khan, a Systems Enigneer . Currently doing Bachelor's in Software engineering at Zhengzhou University.</sub></p>
 
 <h2>Proof at a glance</h2>
 
