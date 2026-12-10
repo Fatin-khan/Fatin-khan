@@ -52,24 +52,23 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=fatin-khan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136224731%3Fu%3D37835d2d623ca0a4583889cd81a90b7ac896128c%26v%3D4&repos=fatin-khan%2Fmicrofluidic-nanoparticle-experiment%2Cfatin-khan%2FAirman%2Cfatin-khan%2FOrdinary-Movies-%2Cfatin-khan%2FFatin-khan&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=fatin-khan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136224731%3Fu%3D37835d2d623ca0a4583889cd81a90b7ac896128c%26v%3D4&repos=fatin-khan%2Fmicrofluidic-nanoparticle-experiment%2Cfatin-khan%2FAirman%2Cfatin-khan%2FOrdinary-Movies-%2Cfatin-khan%2FFatin-khan&v=recruiter-projects-1&mode=dark" width="100%" alt="Fatin Khan selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=fatin-khan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136224731%3Fu%3D37835d2d623ca0a4583889cd81a90b7ac896128c%26v%3D4&repos=fatin-khan%2FAirman%2Cfatin-khan%2Fstaryan-robot-blackbox%2Cfatin-khan%2FDishari&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=fatin-khan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136224731%3Fu%3D37835d2d623ca0a4583889cd81a90b7ac896128c%26v%3D4&repos=fatin-khan%2FAirman%2Cfatin-khan%2Fstaryan-robot-blackbox%2Cfatin-khan%2FDishari&v=recruiter-projects-1&mode=dark" width="100%" alt="Fatin Khan selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">microfluidic-nanoparticle-experiment</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">Read the repository →</a></p>
+<h3><a href="https://github.com/Fatin-khan/Airman">Airman</a></h3>
+<p>Air-quality ETL pipeline for Beijing time-series data.</p>
+<p><sub>Python · Pandas · Docker · ClickHouse</sub></p>
+<p><a href="https://github.com/Fatin-khan/Airman">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Airman">Airman</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Ordinary-Movies-">https://github.com/Fatin-khan/staryan-robot-blackbox</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Fatin-khan/Fatin-khan">Fatin-khan</a></h3><p>Config files for my GitHub profile.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">SENTRIX</a></h3><p>Local-first robotics cybersecurity observability and digital evidence platform.</p><p><sub>Python · FastAPI · Next.js</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Fatin-khan/Dishari">Dishari</a></h3><p>Responsive, accessible website for a nonprofit organisation in Bangladesh.</p><p><sub>Marko Run · JavaScript · CSS</sub></p></td>
 </tr>
 </table>
 
