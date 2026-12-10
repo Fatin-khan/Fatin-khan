@@ -67,7 +67,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><h3><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">SENTRIX</a></h3><p>Local-first robotics cybersecurity observability and digital evidence platform.</p><p><sub>Python · FastAPI · Next.js</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Fatin-khan/staryan-robot-blackbox">Staryan Robot Blackbox</a></h3><p>Local-first robotics cybersecurity observability and digital evidence platform.</p><p><sub>Python · FastAPI · Next.js</sub></p></td>
 <td width="50%" valign="top"><h3><a href="https://github.com/Fatin-khan/Dishari">Dishari</a></h3><p>Responsive, accessible website for a nonprofit organisation in Bangladesh.</p><p><sub>Marko Run · JavaScript · CSS</sub></p></td>
 </tr>
 </table>
